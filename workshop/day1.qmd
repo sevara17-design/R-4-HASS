@@ -850,7 +850,7 @@ ggsave(
 
 ---
 
-## Where next
+## Where next 
 
 Day 2 starts at 09:00 tomorrow with text analytics. Bring your laptop, your GitHub login, and any questions from today.
 
